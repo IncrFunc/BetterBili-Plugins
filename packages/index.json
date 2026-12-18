@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "plugins": [
+    {
+      "manifest_version": 1,
+      "slug": "quick-replay",
+      "name": "重听一句",
+      "version": "1.0.0",
+      "author": "BetterBili",
+      "description": "回退指定秒数，适合重听台词或歌词。",
+      "help": "安装后在播放窗口左上角显示按钮，按 Alt + R 也可以回退。秒数可在插件配置中修改。",
+      "category": "社区插件",
+      "entry": "index.js",
+      "permissions": [
+        "hotkey",
+        "player.control",
+        "storage",
+        "ui"
+      ],
+      "api_level": 1,
+      "settings": [
+        {
+          "key": "seconds",
+          "type": "number",
+          "label": "回退秒数",
+          "min": 1,
+          "max": 60,
+          "step": 1,
+          "default": 5
+        }
+      ],
+      "file": "quick-replay-1.0.0.bplugin",
+      "sha256": "e87a20227e7e3b4d36f0879a9c866327882343e1600fb48d5d9098535e7317dd"
+    },
+    {
+      "manifest_version": 1,
+      "slug": "speed-plus",
+      "name": "倍速增强",
+      "version": "1.0.0",
+      "author": "BetterBili",
+      "description": "提供常用倍速档位和 0.01 到 16 倍的自定义倍速。",
+      "help": "在播放器倍速菜单中提供 0.5、1、1.5、2、4 和自定义档位。自定义值会保存为插件配置。",
+      "category": "社区插件",
+      "entry": "index.js",
+      "permissions": [
+        "player.control",
+        "player.read",
+        "storage",
+        "ui"
+      ],
+      "api_level": 1,
+      "settings": [
+        {
+          "key": "custom",
+          "type": "number",
+          "label": "自定义倍速",
+          "min": 0.01,
+          "max": 16,
+          "step": 0.01,
+          "default": 1.25
+        }
+      ],
+      "icon": "assets/icon.svg",
+      "file": "speed-plus-1.0.0.bplugin",
+      "iconAsset": {
+        "encoding": "base64",
+        "data": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+CiAgPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTcuNSA0Ljh2MTQuNGExIDEgMCAwIDAgMS41My44NWwxMS4yLTcuMmExIDEgMCAwIDAgMC0xLjdsLTExLjItNy4yYTEgMSAwIDAgMC0xLjUzLjg1WiIvPgo8L3N2Zz4K"
+      },
+      "sha256": "847d65a45656fb85febc846cb37f33bb80d7c8d6c5acaebcf8dbd16122534aa5"
+    }
+  ]
+}
